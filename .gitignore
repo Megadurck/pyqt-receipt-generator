@@ -1,0 +1,18 @@
+# Ambiente virtual
+venv/
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Executáveis gerados
+dist/
+build/
+*.spec
+
+# Dados locais
+data/
+
+# Sistema
+.DS_Store
+Thumbs.db
